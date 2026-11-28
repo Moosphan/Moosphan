@@ -3,7 +3,7 @@
  "name": "Hulk Su",
  "location": "Shanghai",
  "since": 2017,
- "followers": 287,
+ "followers": 288,
  "public_repos": 127,
  "own_repos": 52,
  "stars": 6947,
@@ -21,7 +21,7 @@
   "Shell": 1,
   "HTML": 1
  },
- "contributions": 1470,
+ "contributions": 1471,
  "pull_requests": 39,
  "days": [
   [
@@ -1511,7 +1511,7 @@
  ],
  "commits": 1649,
  "prs": 45,
- "issues": 320,
+ "issues": 321,
  "contributed_to": 22,
  "hours": [
   16,
